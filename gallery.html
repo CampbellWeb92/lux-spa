@@ -3,34 +3,75 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gallery | Luxury Spa</title>
+    <meta name="description" content="View the calm atmosphere, professional massage care and refined treatment setting at Luxury Spa.">
+    <meta name="theme-color" content="#050505">
+    <title>Luxury Spa Gallery | Treatment Room & Massage Experience</title>
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <link rel="preload" as="image" href="images/spa-hero.webp" type="image/webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <div class="sparkles"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-    <header class="site-header">
-        <nav class="navbar">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+        <a class="logo" href="index.html" aria-label="Luxury Spa homepage">
+            <img src="images/logo.png" alt="" class="logo-img" width="62" height="62">
+            <span class="logo-text">Luxury <span>Spa</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation menu"><span></span></button>
+        <div class="nav-links" id="primary-navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a class="active" aria-current="page" href="gallery.html">Gallery</a><a class="nav-book" href="contact.html">Book Now</a></div>
+    </nav>
+</header>
+<main id="main-content">
+    <section class="hero page-hero"><div class="container"><div class="hero-content"><p class="eyebrow">Inside Luxury Spa</p><h1>A Glimpse of Calm</h1><p class="hero-copy">Explore the details that create our warm, private and restorative spa atmosphere.</p></div></div></section>
+    <section class="section">
+        <div class="container">
+            <div class="section-heading reveal"><p class="eyebrow">The experience</p><h2>Quiet Luxury in Every Detail</h2><p>A relaxing environment designed to help you settle in and enjoy your treatment.</p></div>
+            <div class="gallery-grid">
+                <figure class="gallery-card reveal"><img src="images/gallery-ambience.webp" alt="Warm candles and elegant spa decor" width="720" height="540" loading="lazy" decoding="async"><figcaption>Warm Spa Ambience</figcaption></figure>
+                <figure class="gallery-card reveal"><img src="images/gallery-artwork.webp" alt="Botanical artwork in the spa treatment room" width="720" height="540" loading="lazy" decoding="async"><figcaption>Refined Details</figcaption></figure>
+                <figure class="gallery-card reveal"><img src="images/gallery-towels.webp" alt="Fresh folded towels in a softly lit spa" width="720" height="540" loading="lazy" decoding="async"><figcaption>Prepared for Comfort</figcaption></figure>
+                <figure class="gallery-card reveal"><img src="images/gallery-treatment.webp" alt="Client enjoying a professional back massage" width="720" height="540" loading="lazy" decoding="async"><figcaption>Restorative Treatment</figcaption></figure>
+                <figure class="gallery-card reveal"><img src="images/gallery-hands.webp" alt="Professional massage therapist providing a back treatment" width="720" height="540" loading="lazy" decoding="async"><figcaption>Professional Care</figcaption></figure>
+                <figure class="gallery-card reveal"><img src="images/gallery-candles.webp" alt="Candles and treatment oils in a luxury spa setting" width="720" height="540" loading="lazy" decoding="async"><figcaption>A Moment to Unwind</figcaption></figure>
+            </div>
+        </div>
+    </section>
+    <section class="section section--tight"><div class="container cta reveal"><p class="eyebrow">Experience it for yourself</p><h2>Your Relaxation Starts Here</h2><p>Reserve a private treatment and enjoy your own moment of calm.</p><a class="btn btn-primary" href="contact.html">Book an Appointment</a></div></section>
+</main>
+<footer class="site-footer">
+    <div class="footer-main container">
+        <div class="footer-brand">
             <a class="logo" href="index.html" aria-label="Luxury Spa homepage">
-                <img src="images/logo.png" alt="Luxury Spa Logo" class="logo-img">
+                <img src="images/logo.png" alt="" class="logo-img" width="62" height="62" loading="lazy">
                 <span class="logo-text">Luxury <span>Spa</span></span>
             </a>
-            <div class="nav-links">
-                <a class="" href="index.html">Home</a>
-                <a class="" href="about.html">About</a>
-                <a class="" href="services.html">Services</a>
-                <a class="active" href="gallery.html">Gallery</a>
-                <a class="" href="contact.html">Contact</a>
+            <p>A calm, private setting for professional massage and wellness treatments designed around your comfort.</p>
+        </div>
+        <div>
+            <h2 class="footer-title">Explore</h2>
+            <div class="footer-links">
+                <a href="about.html">About</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a>
             </div>
-        </nav>
-    </header>
-    <main>
-        <section class="page-hero hero"><div class="hero-content"><div class="eyebrow">Gallery</div><h1>Luxury Spa Moments</h1><p>A glimpse into the calm, elegant atmosphere of Luxury Spa.</p></div></section>
-        <section class="section">
-            <div class="gallery-grid">
-                <div class="gallery-card"><span>Massage Room</span></div><div class="gallery-card"><span>Healing Hands</span></div><div class="gallery-card"><span>Aromatherapy Oils</span></div><div class="gallery-card"><span>Spa Ambience</span></div><div class="gallery-card"><span>Relaxation Massage</span></div><div class="gallery-card"><span>Quiet Escape</span></div><div class="gallery-card"><span>Botanical Detail</span></div><div class="gallery-card"><span>Luxury Décor</span></div>
+        </div>
+        <div>
+            <h2 class="footer-title">Book</h2>
+            <div class="footer-links">
+                <a href="tel:+27795567346">+27 79 556 7346</a>
+                <a href="https://wa.me/27795567346" target="_blank" rel="noopener">WhatsApp</a>
+                <span>By appointment</span>
             </div>
-        </section>
-    </main>
-    <footer>Luxury Spa © 2026</footer>
+        </div>
+    </div>
+    <div class="footer-bottom container">
+        <span>Luxury Spa © <span data-year>2026</span></span>
+        <span>Relax • Renew • Rejuvenate</span>
+    </div>
+</footer>
 </body>
 </html>

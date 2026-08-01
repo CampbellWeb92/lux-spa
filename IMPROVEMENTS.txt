@@ -1,0 +1,31 @@
+LUXURY SPA WEBSITE IMPROVEMENTS
+================================
+
+DESIGN AND CONTENT
+- Rebuilt all five pages with a consistent, modern luxury spa design.
+- Added stronger page structure, calls to action, service content and booking guidance.
+- Replaced every broken background and gallery reference with working local images.
+- Added a polished responsive gallery using optimized crops of the supplied spa photograph.
+
+MOBILE AND USABILITY
+- Added a compact mobile navigation menu with keyboard and outside-click support.
+- Kept the header sticky and improved spacing for phones, tablets and desktops.
+- Added accessible focus states, a skip link, useful alt text and reduced-motion support.
+- Added automatic footer year updates and subtle scroll reveal effects.
+
+PERFORMANCE
+- Converted the large spa photograph to WebP and created right-sized derivatives.
+- Resized and optimized the transparent logo and added a small favicon.
+- Original image size: 2369.8 KB
+- Final image folder size: 360.0 KB
+- Image-size reduction: 84.8%
+- Removed the unnecessary .git folder from the deliverable.
+
+SEO
+- Added unique titles and meta descriptions to every page.
+- Added theme colour, favicon, descriptive headings and local business structured data.
+- Added image dimensions, lazy loading and asynchronous decoding where appropriate.
+
+FILES
+- Open index.html to view the website.
+- Upload the complete folder without changing its internal file structure.

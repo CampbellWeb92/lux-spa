@@ -3,58 +3,75 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Services | Luxury Spa</title>
+    <meta name="description" content="Explore Luxury Spa services including relaxation massage, hot stone therapy, facials, aromatherapy and restorative body treatments.">
+    <meta name="theme-color" content="#050505">
+    <title>Spa Services | Massage, Hot Stone Therapy & Facials</title>
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <link rel="preload" as="image" href="images/spa-hero.webp" type="image/webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <div class="sparkles"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-    <header class="site-header">
-        <nav class="navbar">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+        <a class="logo" href="index.html" aria-label="Luxury Spa homepage">
+            <img src="images/logo.png" alt="" class="logo-img" width="62" height="62">
+            <span class="logo-text">Luxury <span>Spa</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation menu"><span></span></button>
+        <div class="nav-links" id="primary-navigation"><a href="index.html">Home</a><a href="about.html">About</a><a class="active" aria-current="page" href="services.html">Services</a><a href="gallery.html">Gallery</a><a class="nav-book" href="contact.html">Book Now</a></div>
+    </nav>
+</header>
+<main id="main-content">
+    <section class="hero page-hero"><div class="container"><div class="hero-content"><p class="eyebrow">Our treatments</p><h1>Luxury Spa Services</h1><p class="hero-copy">Thoughtful treatments created to ease tension, refresh your skin and restore a sense of balance.</p></div></div></section>
+    <section class="section">
+        <div class="container">
+            <div class="section-heading reveal"><p class="eyebrow">Choose your moment of calm</p><h2>Professional Wellness Care</h2><p>Contact us for current treatment durations, availability and pricing.</p></div>
+            <div class="card-grid">
+                <article class="card service-card reveal"><div class="card-number">01</div><h3>Relaxation Massage</h3><p>Gentle, flowing movements designed to release everyday tension and encourage deep relaxation.</p><div class="service-meta">Relax • Restore</div></article>
+                <article class="card service-card reveal"><div class="card-number">02</div><h3>Deep Tissue Massage</h3><p>Focused pressure works into areas of persistent muscular tension for a stronger, targeted treatment.</p><div class="service-meta">Target • Release</div></article>
+                <article class="card service-card reveal"><div class="card-number">03</div><h3>Hot Stone Therapy</h3><p>Smooth heated stones and massage techniques combine to create comforting warmth and ease.</p><div class="service-meta">Warm • Soothe</div></article>
+                <article class="card service-card reveal"><div class="card-number">04</div><h3>Aromatherapy Massage</h3><p>A calming massage experience enhanced by carefully selected aromatic oils and a gentle rhythm.</p><div class="service-meta">Breathe • Unwind</div></article>
+                <article class="card service-card reveal"><div class="card-number">05</div><h3>Luxury Facial</h3><p>A refreshing skincare ritual focused on cleansing, hydration and a polished, healthy-looking glow.</p><div class="service-meta">Refresh • Glow</div></article>
+                <article class="card service-card reveal"><div class="card-number">06</div><h3>Body Treatment</h3><p>A restorative body-care experience designed to leave your skin feeling smooth and renewed.</p><div class="service-meta">Polish • Renew</div></article>
+            </div>
+        </div>
+    </section>
+    <section class="section section--tight"><div class="container cta reveal"><p class="eyebrow">Appointments available</p><h2>Choose Your Treatment</h2><p>Speak to us about your preferred service and a suitable appointment time.</p><a class="btn btn-primary" href="contact.html">Check Availability</a></div></section>
+</main>
+<footer class="site-footer">
+    <div class="footer-main container">
+        <div class="footer-brand">
             <a class="logo" href="index.html" aria-label="Luxury Spa homepage">
-                <img src="images/logo.png" alt="Luxury Spa Logo" class="logo-img">
+                <img src="images/logo.png" alt="" class="logo-img" width="62" height="62" loading="lazy">
                 <span class="logo-text">Luxury <span>Spa</span></span>
             </a>
-            <div class="nav-links">
-                <a class="" href="index.html">Home</a>
-                <a class="" href="about.html">About</a>
-                <a class="active" href="services.html">Services</a>
-                <a class="" href="gallery.html">Gallery</a>
-                <a class="" href="contact.html">Contact</a>
+            <p>A calm, private setting for professional massage and wellness treatments designed around your comfort.</p>
+        </div>
+        <div>
+            <h2 class="footer-title">Explore</h2>
+            <div class="footer-links">
+                <a href="about.html">About</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a>
             </div>
-        </nav>
-    </header>
-    <main>
-        <section class="page-hero hero">
-            <div class="hero-content">
-                <div class="eyebrow">Our Services</div>
-                <h1>Luxury Treatments</h1>
-                <p>Choose from relaxing massage, hot stone therapy, facials and wellness treatments designed to restore calm.</p>
+        </div>
+        <div>
+            <h2 class="footer-title">Book</h2>
+            <div class="footer-links">
+                <a href="tel:+27795567346">+27 79 556 7346</a>
+                <a href="https://wa.me/27795567346" target="_blank" rel="noopener">WhatsApp</a>
+                <span>By appointment</span>
             </div>
-        </section>
-
-        <section class="section">
-            <div class="section-title">
-                <div class="eyebrow">Premium Wellness Care</div>
-                <h2>Spa Services</h2>
-                <p class="lead">Professional treatments in a calm black, silver, white and gold luxury setting.</p>
-            </div>
-
-            <div class="grid">
-                <article class="card">
-                    <h3>Relaxation Massage</h3>
-                    <p>Gentle, calming massage designed to ease tension and encourage full-body relaxation.</p>
-                </article>
-                <article class="card">
-                    <h3>Hot Stone Therapy</h3>
-                    <p>Warm stone therapy to soothe tired muscles and create a deeper sense of comfort.</p>
-                </article>
-                <article class="card">
-                    <h3>Luxury Facials</h3>
-                    <p>Refreshing skincare treatments using a soothing spa approach for a polished glow.</p>
-                </article>
-            </div>
-        </section>
-    </main>
-    <footer>Luxury Spa © 2026</footer>
+        </div>
+    </div>
+    <div class="footer-bottom container">
+        <span>Luxury Spa © <span data-year>2026</span></span>
+        <span>Relax • Renew • Rejuvenate</span>
+    </div>
+</footer>
 </body>
 </html>
