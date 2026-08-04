@@ -40,6 +40,75 @@
     updateHeader();
     window.addEventListener('scroll', updateHeader, { passive: true });
 
+    const galleryCards = document.querySelectorAll('.gallery-card');
+    if (galleryCards.length) {
+        const lightbox = document.createElement('div');
+        lightbox.className = 'gallery-lightbox';
+        lightbox.setAttribute('role', 'dialog');
+        lightbox.setAttribute('aria-modal', 'true');
+        lightbox.setAttribute('aria-hidden', 'true');
+        lightbox.setAttribute('aria-label', 'Expanded gallery image');
+        lightbox.innerHTML = `
+            <div class="gallery-lightbox__content">
+                <button class="gallery-lightbox__close" type="button" aria-label="Close expanded image">&times;</button>
+                <img class="gallery-lightbox__image" src="" alt="">
+                <p class="gallery-lightbox__caption"></p>
+            </div>
+        `;
+        document.body.appendChild(lightbox);
+
+        const lightboxImage = lightbox.querySelector('.gallery-lightbox__image');
+        const lightboxCaption = lightbox.querySelector('.gallery-lightbox__caption');
+        const closeButton = lightbox.querySelector('.gallery-lightbox__close');
+        let lastFocusedCard = null;
+
+        const openLightbox = (card) => {
+            const image = card.querySelector('img');
+            const caption = card.querySelector('figcaption');
+            if (!image || !lightboxImage || !lightboxCaption) return;
+
+            lastFocusedCard = card;
+            lightboxImage.src = image.currentSrc || image.src;
+            lightboxImage.alt = image.alt || '';
+            lightboxCaption.textContent = caption?.textContent?.trim() || image.alt || '';
+            lightbox.classList.add('is-open');
+            lightbox.setAttribute('aria-hidden', 'false');
+            document.body.classList.add('lightbox-open');
+            closeButton?.focus();
+        };
+
+        const closeLightbox = () => {
+            if (!lightbox.classList.contains('is-open')) return;
+            lightbox.classList.remove('is-open');
+            lightbox.setAttribute('aria-hidden', 'true');
+            document.body.classList.remove('lightbox-open');
+            lightboxImage.src = '';
+            lastFocusedCard?.focus();
+        };
+
+        galleryCards.forEach((card) => {
+            card.setAttribute('role', 'button');
+            card.setAttribute('tabindex', '0');
+            card.setAttribute('aria-label', `Open ${card.querySelector('figcaption')?.textContent?.trim() || 'gallery image'}`);
+
+            card.addEventListener('click', () => openLightbox(card));
+            card.addEventListener('keydown', (event) => {
+                if (event.key === 'Enter' || event.key === ' ') {
+                    event.preventDefault();
+                    openLightbox(card);
+                }
+            });
+        });
+
+        closeButton?.addEventListener('click', closeLightbox);
+        lightbox.addEventListener('click', (event) => {
+            if (event.target === lightbox) closeLightbox();
+        });
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') closeLightbox();
+        });
+    }
+
     const revealItems = document.querySelectorAll('.reveal');
     if ('IntersectionObserver' in window && revealItems.length) {
         const observer = new IntersectionObserver((entries, obs) => {
