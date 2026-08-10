@@ -32,8 +32,8 @@ body {
         radial-gradient(circle at 12% 4%, rgba(215, 177, 93, 0.12), transparent 25rem),
         radial-gradient(circle at 90% 55%, rgba(255, 255, 255, 0.06), transparent 30rem),
         var(--black);
-    font-family: "Poppins", Arial, sans-serif;
-    line-height: 1.6;
+    font-family: "Montserrat", Arial, sans-serif;
+    line-height: 1.72;
     -webkit-font-smoothing: antialiased;
 }
 
@@ -59,7 +59,7 @@ main { flex: 1; }
 
 h1, h2, h3, p { margin-top: 0; }
 h1, h2, h3 {
-    font-family: "Cinzel", Georgia, serif;
+    font-family: "Cormorant Garamond", Georgia, serif;
     line-height: 1.15;
 }
 
@@ -93,8 +93,8 @@ h1, h2, h3 {
     margin-bottom: 0.85rem;
     color: var(--gold);
     font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.25em;
+    font-weight: 600;
+    letter-spacing: 0.22em;
     text-transform: uppercase;
 }
 
@@ -138,7 +138,7 @@ h1, h2, h3 {
 
 .navbar {
     position: relative;
-    min-height: 86px;
+    min-height: 108px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -154,15 +154,15 @@ h1, h2, h3 {
     text-decoration: none;
 }
 .logo-img {
-    width: 62px;
-    height: 62px;
+    width: 96px;
+    height: 96px;
     object-fit: contain;
-    
+    filter: none;
 }
 .logo-text {
-    font-family: "Cinzel", Georgia, serif;
-    font-weight: 700;
-    letter-spacing: 0.09em;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-weight: 600;
+    letter-spacing: 0.045em;
 }
 .logo-text span { color: var(--gold); }
 
@@ -255,7 +255,7 @@ h1, h2, h3 {
 .hero h1 {
     margin-bottom: 1.4rem;
     font-size: clamp(3rem, 8vw, 6.6rem);
-    letter-spacing: 0.035em;
+    letter-spacing: 0.015em;
     text-wrap: balance;
     text-shadow: 0 14px 50px rgba(0, 0, 0, 0.62);
 }
@@ -358,7 +358,7 @@ h1, h2, h3 {
     border-radius: 50%;
     color: var(--gold-light);
     background: rgba(215, 177, 93, 0.07);
-    font-family: "Cinzel", Georgia, serif;
+    font-family: "Cormorant Garamond", Georgia, serif;
     font-weight: 700;
 }
 .card h3 { margin-bottom: 0.7rem; color: var(--gold-light); font-size: 1.35rem; }
@@ -407,7 +407,7 @@ h1, h2, h3 {
     justify-content: space-between;
     gap: 1rem;
     color: var(--white);
-    font-family: "Cinzel", Georgia, serif;
+    font-family: "Cormorant Garamond", Georgia, serif;
 }
 .image-caption span:last-child { color: var(--gold-light); }
 
@@ -428,7 +428,7 @@ h1, h2, h3 {
     display: block;
     margin-bottom: 0.2rem;
     color: var(--gold-light);
-    font-family: "Cinzel", Georgia, serif;
+    font-family: "Cormorant Garamond", Georgia, serif;
 }
 .feature-item span { color: var(--muted); font-size: 0.88rem; }
 
@@ -485,7 +485,7 @@ h1, h2, h3 {
     bottom: 1.1rem;
     z-index: 1;
     color: var(--white);
-    font-family: "Cinzel", Georgia, serif;
+    font-family: "Cormorant Garamond", Georgia, serif;
     font-weight: 600;
     letter-spacing: 0.04em;
 }
@@ -544,7 +544,7 @@ body.lightbox-open {
 .gallery-lightbox__caption {
     margin: 0.85rem 3.5rem 0;
     color: var(--white);
-    font-family: "Cinzel", Georgia, serif;
+    font-family: "Cormorant Garamond", Georgia, serif;
     font-size: clamp(0.95rem, 2vw, 1.15rem);
     letter-spacing: 0.04em;
     text-align: center;
@@ -665,7 +665,7 @@ body.lightbox-open {
     border: 1px solid var(--line);
     border-radius: 50%;
     color: var(--gold-light);
-    font-family: "Cinzel", Georgia, serif;
+    font-family: "Cormorant Garamond", Georgia, serif;
 }
 
 .cta {
@@ -697,6 +697,11 @@ body.lightbox-open {
 }
 .footer-brand { max-width: 430px; }
 .footer-brand .logo { margin-bottom: 1rem; }
+.footer-brand .logo-img {
+    width: 118px;
+    height: 118px;
+}
+
 .footer-brand p { color: var(--muted); }
 .footer-title { margin-bottom: 1rem; color: var(--gold-light); font-size: 1rem; }
 .footer-links { display: grid; gap: 0.6rem; }
@@ -733,8 +738,8 @@ body.lightbox-open {
 }
 
 @media (max-width: 800px) {
-    .navbar { min-height: 76px; }
-    .logo-img { width: 54px; height: 54px; }
+    .navbar { min-height: 88px; }
+    .logo-img { width: 76px; height: 76px; }
     .menu-toggle { display: block; }
     .js .nav-links {
         position: absolute;
@@ -765,7 +770,7 @@ body.lightbox-open {
     .nav-links a { width: 100%; padding: 0.85rem 1rem; }
     .nav-book { margin-left: 0; }
     .hero {
-        min-height: calc(100svh - 76px);
+        min-height: calc(100svh - 88px);
         background-image:
             linear-gradient(90deg, rgba(0, 0, 0, 0.91), rgba(0, 0, 0, 0.6)),
             url("images/spa-hero-small.webp");
@@ -778,7 +783,7 @@ body.lightbox-open {
 
 @media (max-width: 620px) {
     .container { width: min(100% - 1.5rem, var(--container)); }
-    .logo-text { font-size: 0.92rem; }
+    .logo-text { font-size: 0.98rem; }
     .hero-content { padding: 4.5rem 0 6rem; }
     .hero h1 { font-size: clamp(2.8rem, 15vw, 4.2rem); }
     .hero-actions { display: grid; }
