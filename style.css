@@ -6,10 +6,10 @@
     --white: #ffffff;
     --silver: #c9c9c9;
     --muted: #a9a9a9;
-    --gold: #d7b15d;
-    --gold-light: #f4dea3;
-    --gold-dark: #9a7029;
-    --line: rgba(215, 177, 93, 0.25);
+    --gold: #b6a079;
+    --gold-light: #ded5c4;
+    --gold-dark: #76694f;
+    --line: rgba(222, 213, 196, 0.18);
     --line-soft: rgba(255, 255, 255, 0.1);
     --glass: rgba(13, 13, 13, 0.82);
     --shadow: 0 24px 70px rgba(0, 0, 0, 0.45);
@@ -29,7 +29,7 @@ body {
     overflow-x: hidden;
     color: var(--white);
     background:
-        radial-gradient(circle at 12% 4%, rgba(215, 177, 93, 0.12), transparent 25rem),
+        radial-gradient(circle at 12% 4%, rgba(255, 255, 255, 0.055), transparent 25rem),
         radial-gradient(circle at 90% 55%, rgba(255, 255, 255, 0.06), transparent 30rem),
         var(--black);
     font-family: "Montserrat", Arial, sans-serif;
@@ -73,7 +73,7 @@ h1, h2, h3 {
     padding: 0.8rem 1rem;
     border-radius: 0.6rem;
     color: #080808;
-    background: var(--gold-light);
+    background: #d8d1c3;
     font-weight: 700;
     transition: top 0.2s ease;
 }
@@ -164,7 +164,7 @@ h1, h2, h3 {
     font-weight: 600;
     letter-spacing: 0.045em;
 }
-.logo-text span { color: var(--gold); }
+.logo-text { color: var(--white); text-transform: uppercase; }
 
 .nav-links {
     display: flex;
@@ -185,8 +185,8 @@ h1, h2, h3 {
 .nav-links a:hover,
 .nav-links a.active,
 .nav-links a[aria-current="page"] {
-    color: var(--gold-light);
-    background: rgba(215, 177, 93, 0.09);
+    color: var(--white);
+    background: rgba(255, 255, 255, 0.07);
 }
 .nav-book {
     margin-left: 0.35rem;
@@ -212,7 +212,7 @@ h1, h2, h3 {
     height: 2px;
     margin: 5px auto;
     border-radius: 2px;
-    background: var(--gold-light);
+    background: #d8d1c3;
     transition: transform 0.25s ease, opacity 0.25s ease;
 }
 .menu-toggle[aria-expanded="true"] span { opacity: 0; }
@@ -238,7 +238,7 @@ h1, h2, h3 {
     position: absolute;
     inset: 0;
     z-index: -1;
-    background: radial-gradient(circle at 14% 50%, rgba(215, 177, 93, 0.16), transparent 35rem);
+    background: radial-gradient(circle at 14% 50%, rgba(255, 255, 255, 0.07), transparent 35rem);
 }
 .hero::after {
     content: "";
@@ -280,7 +280,7 @@ h1, h2, h3 {
 .hero-points li::before {
     content: "✦";
     margin-right: 0.5rem;
-    color: var(--gold);
+    color: var(--silver);
 }
 
 .page-hero {
@@ -311,16 +311,16 @@ h1, h2, h3 {
 .btn:hover { transform: translateY(-2px); }
 .btn-primary {
     color: #090909;
-    background: linear-gradient(135deg, var(--gold-dark), var(--gold-light), var(--gold));
-    box-shadow: 0 12px 35px rgba(215, 177, 93, 0.2);
+    background: #d8d1c3;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
 }
-.btn-primary:hover { box-shadow: 0 15px 42px rgba(215, 177, 93, 0.3); }
+.btn-primary:hover { background: #e4ded3; box-shadow: 0 15px 38px rgba(0, 0, 0, 0.34); }
 .btn-secondary {
     color: var(--white);
     border-color: rgba(255, 255, 255, 0.25);
     background: rgba(255, 255, 255, 0.06);
 }
-.btn-secondary:hover { border-color: var(--gold); background: rgba(215, 177, 93, 0.08); }
+.btn-secondary:hover { border-color: rgba(255, 255, 255, 0.42); background: rgba(255, 255, 255, 0.09); }
 
 /* Content cards */
 .card-grid {
@@ -344,7 +344,7 @@ h1, h2, h3 {
     position: absolute;
     inset: 0;
     pointer-events: none;
-    background: linear-gradient(135deg, rgba(215, 177, 93, 0.12), transparent 45%);
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.05), transparent 45%);
 }
 .card:hover { transform: translateY(-5px); border-color: var(--line); }
 .card > * { position: relative; }
@@ -356,12 +356,12 @@ h1, h2, h3 {
     place-items: center;
     border: 1px solid var(--line);
     border-radius: 50%;
-    color: var(--gold-light);
-    background: rgba(215, 177, 93, 0.07);
+    color: var(--silver);
+    background: rgba(255, 255, 255, 0.045);
     font-family: "Cormorant Garamond", Georgia, serif;
     font-weight: 700;
 }
-.card h3 { margin-bottom: 0.7rem; color: var(--gold-light); font-size: 1.35rem; }
+.card h3 { margin-bottom: 0.7rem; color: var(--white); font-size: 1.35rem; }
 .card p { margin-bottom: 0; color: var(--muted); }
 .card ul {
     margin: 1.1rem 0 0;
@@ -370,7 +370,7 @@ h1, h2, h3 {
     color: var(--silver);
 }
 .card li { margin-top: 0.5rem; }
-.card li::before { content: "•"; margin-right: 0.55rem; color: var(--gold); }
+.card li::before { content: "•"; margin-right: 0.55rem; color: var(--silver); }
 
 .split {
     display: grid;
@@ -409,7 +409,7 @@ h1, h2, h3 {
     color: var(--white);
     font-family: "Cormorant Garamond", Georgia, serif;
 }
-.image-caption span:last-child { color: var(--gold-light); }
+.image-caption span:last-child { color: var(--silver); }
 
 .feature-strip {
     display: grid;
@@ -427,16 +427,36 @@ h1, h2, h3 {
 .feature-item strong {
     display: block;
     margin-bottom: 0.2rem;
-    color: var(--gold-light);
+    color: var(--white);
     font-family: "Cormorant Garamond", Georgia, serif;
 }
 .feature-item span { color: var(--muted); font-size: 0.88rem; }
 
 /* Services */
 .service-card { display: flex; flex-direction: column; }
+.price-list {
+    display: grid;
+    gap: 0;
+    margin-top: 1.35rem;
+    overflow: hidden;
+    border: 1px solid var(--line-soft);
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.025);
+}
+.price-list > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.72rem 0.9rem;
+    border-bottom: 1px solid var(--line-soft);
+}
+.price-list > div:last-child { border-bottom: 0; }
+.price-list span { color: var(--muted); font-size: 0.88rem; }
+.price-list strong { color: var(--white); font-size: 0.95rem; font-weight: 600; }
 .treatment-price {
     margin-top: 1rem;
-    color: var(--gold-light);
+    color: var(--white);
     font-family: "Cormorant Garamond", serif;
     font-size: 1.45rem;
     font-weight: 700;
@@ -446,7 +466,7 @@ h1, h2, h3 {
 .service-card .service-meta {
     margin-top: auto;
     padding-top: 1.25rem;
-    color: var(--gold);
+    color: var(--muted);
     font-size: 0.82rem;
     font-weight: 700;
     letter-spacing: 0.12em;
@@ -631,7 +651,7 @@ body.lightbox-open {
     background: rgba(255, 255, 255, 0.035);
     transition: border-color 0.2s ease, background 0.2s ease;
 }
-.contact-link:hover { border-color: var(--line); background: rgba(215, 177, 93, 0.07); }
+.contact-link:hover { border-color: var(--line); background: rgba(255, 255, 255, 0.06); }
 .contact-icon {
     flex: 0 0 42px;
     height: 42px;
@@ -639,11 +659,11 @@ body.lightbox-open {
     place-items: center;
     border-radius: 50%;
     color: #090909;
-    background: var(--gold-light);
+    background: #d8d1c3;
     font-weight: 800;
 }
 .contact-link small { display: block; color: var(--muted); }
-.contact-link strong { color: var(--gold-light); }
+.contact-link strong { color: var(--white); }
 .hours-list { margin: 1.3rem 0 0; padding: 0; list-style: none; }
 .hours-list li {
     display: flex;
@@ -654,7 +674,7 @@ body.lightbox-open {
     color: var(--silver);
 }
 .hours-list li:last-child { border-bottom: 0; }
-.hours-list span:last-child { color: var(--gold-light); text-align: right; }
+.hours-list span:last-child { color: var(--white); text-align: right; }
 .steps { counter-reset: booking; margin: 1.5rem 0 0; padding: 0; list-style: none; }
 .steps li {
     counter-increment: booking;
@@ -673,7 +693,7 @@ body.lightbox-open {
     place-items: center;
     border: 1px solid var(--line);
     border-radius: 50%;
-    color: var(--gold-light);
+    color: var(--white);
     font-family: "Cormorant Garamond", Georgia, serif;
 }
 
@@ -712,10 +732,10 @@ body.lightbox-open {
 }
 
 .footer-brand p { color: var(--muted); }
-.footer-title { margin-bottom: 1rem; color: var(--gold-light); font-size: 1rem; }
+.footer-title { margin-bottom: 1rem; color: var(--white); font-size: 1rem; }
 .footer-links { display: grid; gap: 0.6rem; }
 .footer-links a { color: var(--muted); text-decoration: none; }
-.footer-links a:hover { color: var(--gold-light); }
+.footer-links a:hover { color: var(--white); }
 .footer-bottom {
     display: flex;
     justify-content: space-between;
