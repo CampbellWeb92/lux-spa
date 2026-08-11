@@ -434,6 +434,15 @@ h1, h2, h3 {
 
 /* Services */
 .service-card { display: flex; flex-direction: column; }
+.treatment-price {
+    margin-top: 1rem;
+    color: var(--gold-light);
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.45rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
 .service-card .service-meta {
     margin-top: auto;
     padding-top: 1.25rem;
