@@ -51,7 +51,7 @@
         lightbox.innerHTML = `
             <div class="gallery-lightbox__content">
                 <button class="gallery-lightbox__close" type="button" aria-label="Close expanded image">&times;</button>
-                <img class="gallery-lightbox__image" src="" alt="">
+                <img draggable="false" class="gallery-lightbox__image" src="" alt="">
                 <p class="gallery-lightbox__caption"></p>
             </div>
         `;
@@ -124,3 +124,16 @@
         revealItems.forEach((item) => item.classList.add('is-visible'));
     }
 })();
+
+// Discourage casual saving, including inside the dynamically created lightbox.
+function guardSpaImages(event) {
+    const target = event.target;
+    if (!(target instanceof Element)) return;
+    if (target.closest('img, .logo, .image-frame, .gallery-card') ||
+        (target.closest('.hero, .cta, .service-card') &&
+         !target.closest('a, button, input, textarea') && !window.getSelection()?.toString())) {
+        event.preventDefault();
+    }
+}
+document.addEventListener('contextmenu', guardSpaImages, true);
+document.addEventListener('dragstart', guardSpaImages, true);

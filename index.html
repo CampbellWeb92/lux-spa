@@ -4,10 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Relax, renew and rejuvenate with professional massage and wellness treatments in a calm, private luxury spa setting.">
-    <meta name="theme-color" content="#050505">
+    <meta name="theme-color" content="#151513">
     <title>Luxury Spa | Massage & Wellness Treatments</title>
-    <link rel="icon" href="images/favicon.png" type="image/png">
-    <link rel="preload" as="image" href="images/spa-hero.webp" type="image/webp">
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="preload" as="image" href="images/spa-hero-small.webp" media="(max-width: 800px)" type="image/webp">
+    <link rel="preload" as="image" media="(width > 800px)" href="images/spa-hero.webp" type="image/webp">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -19,8 +20,8 @@
 <a class="skip-link" href="#main-content">Skip to content</a>
 <header class="site-header">
     <nav class="navbar container" aria-label="Main navigation">
-        <a class="logo" href="index.html" aria-label="Luxury Spa homepage">
-            <img src="images/logo.png" alt="" class="logo-img" width="100" height="100">
+        <a draggable="false" class="logo" href="index.html" aria-label="Luxury Spa homepage">
+            <img draggable="false" src="images/logo.svg" alt="" class="logo-img" width="100" height="100">
             <span class="logo-text">LUXURY SPA</span>
         </a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation menu"><span></span></button>
@@ -60,9 +61,15 @@
                 <p>Choose a treatment that helps you slow down, release everyday tension and enjoy a polished spa experience in complete comfort.</p>
             </div>
             <div class="card-grid">
-                <article class="card reveal"><div class="card-number">01</div><h3>Relaxation Massage</h3><p>Gentle, flowing techniques that encourage full-body relaxation and a quieter state of mind.</p><div class="treatment-price">From R300</div></article>
-                <article class="card reveal"><div class="card-number">02</div><h3>Hot Stone Therapy</h3><p>Comforting warmth helps soothe tired muscles and creates a deeper sense of ease.</p><div class="treatment-price">From R350</div></article>
-                <article class="card reveal"><div class="card-number">03</div><h3>Luxury Facials</h3><p>Refreshing skincare rituals focused on comfort, hydration and a healthy-looking glow.</p><div class="treatment-price">From R250</div></article>
+                <article class="card treatment-card reveal">
+                    <img class="treatment-photo" src="images/relaxation.webp" width="618" height="408" alt="Gentle shoulder massage" loading="lazy" decoding="async" draggable="false">
+                    <div class="card-number">01</div><h3>Relaxation Massage</h3><p>Gentle, flowing techniques that encourage full-body relaxation and a quieter state of mind.</p><div class="treatment-price">From R300</div></article>
+                <article class="card treatment-card reveal">
+                    <img class="treatment-photo" src="images/hot-stone.webp" width="618" height="408" alt="Smooth basalt stones resting on the back" loading="lazy" decoding="async" draggable="false">
+                    <div class="card-number">02</div><h3>Hot Stone Therapy</h3><p>Comforting warmth helps soothe tired muscles and creates a deeper sense of ease.</p><div class="treatment-price">From R350</div></article>
+                <article class="card treatment-card reveal">
+                    <img class="treatment-photo" src="images/facial.webp" width="618" height="408" alt="A facial mask being applied with a soft brush" loading="lazy" decoding="async" draggable="false">
+                    <div class="card-number">03</div><h3>Luxury Facials</h3><p>Refreshing skincare rituals focused on comfort, hydration and a healthy-looking glow.</p><div class="treatment-price">From R250</div></article>
             </div>
         </div>
     </section>
@@ -77,7 +84,7 @@
                 <a class="btn btn-secondary" href="about.html">Discover Our Philosophy</a>
             </div>
             <figure class="image-frame reveal">
-                <img src="images/spa-treatment.webp" alt="Professional massage treatment in a warm luxury spa room" width="900" height="900" loading="lazy" decoding="async">
+                <img draggable="false" src="images/spa-treatment.webp" alt="Professional massage treatment in a warm luxury spa room" width="900" height="900" loading="lazy" decoding="async">
                 <figcaption class="image-caption"><span>LUXURY SPA</span><span>Calm, personalised care</span></figcaption>
             </figure>
         </div>
@@ -95,8 +102,8 @@
 <footer class="site-footer">
     <div class="footer-main container">
         <div class="footer-brand">
-            <a class="logo" href="index.html" aria-label="Luxury Spa homepage">
-                <img src="images/logo.png" alt="" class="logo-img" width="100" height="100" loading="lazy">
+            <a draggable="false" class="logo" href="index.html" aria-label="Luxury Spa homepage">
+                <img draggable="false" src="images/logo.svg" alt="" class="logo-img" width="100" height="100" loading="lazy">
                 <span class="logo-text">LUXURY SPA</span>
             </a>
             <p>A calm, private setting for professional massage and wellness treatments designed around your comfort.</p>
